@@ -28,7 +28,7 @@ No account needed.
 |---|---|---|
 | **Royal AI Firewall** | Shows which AI bots visit your site, then lets you allow, block or rate-limit each one | [WordPress.org](https://wordpress.org/plugins/royal-ai-firewall/) |
 | **Royal Links** | Short links, link cloaking, click tracking, geo-targeting, A/B tests and QR codes, with no premium tier | [WordPress.org](https://wordpress.org/plugins/royal-links/) |
-| **SiteVault** | Manual backups, restore and migration | [WordPress.org](https://wordpress.org/plugins/sitevault-backup-restore-migration/) |
+| **SiteVault** | Scheduled backups on your own server, restore and migration | [WordPress.org](https://wordpress.org/plugins/sitevault-backup-restore-migration/) |
 | **Royal Access** | Accessibility toolbar, content audit, WCAG code fixes and contrast checker | [WordPress.org](https://wordpress.org/plugins/royal-access/) |
 | **Royal SMTP** | Sends WordPress email through SendGrid, Brevo, Mailgun, Resend, SMTP.com or your own SMTP server | [Download](https://royalplugins.com/royal-smtp/) · [Source](https://github.com/royalplugins/royal-smtp) |
 
